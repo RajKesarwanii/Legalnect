@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Legalnect">
+        <activity
+            android:name=".Users.LegalDocs.LegalDocsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Users.StudentConsultant.Student_ConsultantActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Users.TopLawyers.TopLawyersActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Users.Emergency.EmergencyActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Onboardings.ChatbotOnboardingActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize|stateHidden" />
+        <activity
+            android:name=".Onboardings.CommunityOnboardingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Onboardings.LawyerOnboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Utils.RejectedScreenActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Utils.PendingScreenActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Lawyers.LawyerDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Utils.Adv_RegisterActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Utils.RegisterActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Utils.LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Utils.GreetActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Utils.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".Users.UserDashboardActivity"
+            android:exported="true" />
+    </application>
+
+</manifest>

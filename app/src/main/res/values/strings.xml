@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">Legalnect</string>
+    <string name="app_logo">Legalnect Logo</string>
+    <string name="Greet_title">Start your legal journey</string>
+    <string name="Greet_subtitle">Lawyers you can trust, just a tap away—let’s get started!</string>
+    <string name="Greet_btn">Get Started</string>
+    //login strings
+    <string name="Login_txt">Login</string>
+    <string name="Forgot_Password_txt">Forgot Password?</string>
+    //Register Strings
+    <string name="Register_txt">Register</string>
+    <string name="SignIn_txt">SignIn</string>
+    <string name="SignUp_txt">SignUp</string>
+    <string name="Name_txt">Full Name</string>
+    <string name="Gender_txt">Gender</string>
+    <string name="Male_txt">Male</string>
+    <string name="Female_txt">Female</string>
+    <string name="Other_txt">Other</string>
+    <string name="Email_txt">Email</string>
+    <string name="Mobile_txt">Phone Number</string>
+    <string name="Password_txt">Password</string>
+    <string name="Confirm_Password_txt">Confirm Password</string>
+    <string name="Role_txt">Role</string>
+    <string name="Submit_txt">Submit</string>
+    //Buttom navigation
+    <string name="Home">home</string>
+    <string name="Search">search</string>
+    <string name="Blog">blog</string>
+    <string name="Chatbot">bot</string>
+    <string name="Profile">profile</string>
+
+    //middle UserDashboard cards
+    <string name="txt_Documents">Legal"\n"Documents</string>
+    <string name="txt_Booking">My"\n"Booking</string>
+    <string name="txt_Consultant">Student"\n"Consultant</string>
+    <string name="txt_Saved">Saved"\n"Lawyers</string>
+    <string name="txt_welcome">Welcome,</string>
+
+    //Onboarding
+    <string name="head_Community">Stay Connected with Legal Community</string>
+    <string name="sub_head_Community">Explore posts from our team. Like and share to stay engaged.</string>
+
+    <string name="head_Chatbot">Chat with Your Legal Assistant</string>
+    <string name="sub_head_Chatbot">Ask questions anytime! Our chatbot helps you with instant legal guidance,24/7.</string>
+
+    <string name="head_lawyer">Book &amp; Consult Trusted Lawyers</string>
+    <string name="sub_head_lawyer">Easily find verified lawyers, book appointments, and get reliable guidance.</string>
+
+    //EmergencyContacts
+
+    <string name="txtEmergency_Contacts_head">Emergency Contacts</string>
+
+    //Chatbot
+    <string name="chat_head">Welcome to Legalnect AI</string>
+
+</resources>

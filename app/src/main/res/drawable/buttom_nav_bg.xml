@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Gradient Fill (App Theme Blue → Purple) -->
+    <gradient
+        android:angle="135"
+        android:startColor="#4C00C2"
+    android:endColor="#00B4DB"
+    android:type="linear" />
+
+    <!-- Rounded Corners -->
+    <corners android:radius="28dp" />
+
+    <!-- Premium Golden Border -->
+    <stroke
+        android:width="2.5dp"
+        android:color="#E5C07B"/>
+</shape>

@@ -1,0 +1,39 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base application theme -->
+    <style name="Base.Theme.Legalnect" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Disable forced dark mode -->
+        <item name="android:forceDarkAllowed" tools:targetApi="29">false</item>
+
+        <!-- Primary branding colors -->
+        <item name="colorPrimary">@color/navy_blue</item>
+<!--        <item name="colorPrimaryVariant">@color.light_blue_900</item>-->
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Secondary (accents, FABs, highlights) -->
+<!--        <item name="colorSecondary">@color.secondary_gold</item>-->
+        <item name="colorOnSecondary">@color/black</item>
+
+        <!-- Backgrounds -->
+        <item name="android:windowBackground">@color/white</item>
+<!--        <item name="colorBackground">@color/white</item>-->
+        <item name="colorOnBackground">@color/black</item>
+
+        <!-- Surface (cards, nav, sheets) -->
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/txt_color</item>
+
+        <!-- Error state -->
+        <item name="colorError">@color/red</item>
+        <item name="colorOnError">@color/white</item>
+    </style>
+
+    <!-- Main theme alias -->
+    <style name="Theme.Legalnect" parent="Base.Theme.Legalnect" />
+
+    <!-- Overlay for fullscreen (e.g., splash, onboarding) -->
+    <style name="ThemeOverlay.Legalnect.FullscreenContainer" parent="">
+        <item name="fullscreenBackgroundColor">@color/light_blue_600</item>
+    </style>
+
+</resources>

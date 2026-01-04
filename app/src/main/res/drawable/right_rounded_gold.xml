@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Solid fill color -->
+    <solid android:color="#FFD600" />
+
+    <!-- Round only top-right & bottom-right corners -->
+    <corners
+        android:topRightRadius="50dp"
+        android:bottomRightRadius="50dp"
+        android:topLeftRadius="50dp"
+        android:bottomLeftRadius="50dp" />
+
+</shape>

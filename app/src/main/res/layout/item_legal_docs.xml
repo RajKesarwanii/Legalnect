@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp"
+    app:cardCornerRadius="18dp"
+    app:cardElevation="6dp"
+    android:backgroundTint="@android:color/white">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="8dp">
+
+        <!-- Document Icon -->
+
+        <!-- Document Title -->
+
+        <!-- ✅ Document Charge (Added Section) -->
+
+        <ImageView
+            android:id="@+id/docIcon"
+            android:layout_width="40dp"
+            android:layout_height="43dp"
+            tools:ignore="ContentDescription" />
+
+        <TextView
+            android:id="@+id/docTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_toEndOf="@id/docIcon"
+            android:textColor="#0C1A55"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            tools:ignore="TextSizeCheck" />
+
+        <TextView
+            android:id="@+id/docCharge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/docTitle"
+            android:layout_alignStart="@id/docTitle"
+            android:layout_marginTop="10dp"
+            android:text="Charges: ₹500"
+            android:textColor="#666666"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <!-- Apply Now Button -->
+        <Button
+            android:id="@+id/bookBtn"
+            android:layout_width="100dp"
+            android:layout_height="60dp"
+            android:layout_alignParentEnd="true"
+            android:backgroundTint="@color/navy_blue"
+            android:clickable="true"
+            android:focusable="false"
+            android:text="Apply now"
+            android:textAllCaps="false"
+            android:textColor="@android:color/white"
+            android:textSize="14sp"
+            tools:ignore="RelativeOverlap" />
+
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

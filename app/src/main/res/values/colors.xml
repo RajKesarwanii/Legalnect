@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="navy_blue">#0E2A47</color>
+    <color name="red">#D50000</color>
+    <color name="transparent">#00000000</color>
+    <color name="golden_accent">#C99700</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="hint_color">#555555</color>
+    <color name="txt_color">@color/black</color>
+
+    <color name="secondary_gold">#F5C542</color>
+    <color name="light_blue_600">#FF039BE5</color>
+    <color name="light_blue_900">#FF01579B</color>
+    <color name="light_blue_A200">#FF40C4FF</color>
+    <color name="light_blue_A400">#FF00B0FF</color>
+    <color name="black_overlay">#66000000</color>   <!-- Premium Gold -->
+    <color name="mid_ud_card">#FFFDF7</color>   <!-- mid user card -->
+    <color name="primaryBlue">#0B3B8C</color>
+
+</resources>

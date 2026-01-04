@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Base.Theme.Legalnect" parent="Theme.MaterialComponents.Light.NoActionBar">
+
+        <!-- This line disables system dark theme -->
+        <item name="android:forceDarkAllowed">false</item>
+
+        <!-- Optional: Set light background -->
+        <item name="android:windowBackground">@color/white</item>
+    </style>
+</resources>

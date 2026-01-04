@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white"
+    tools:context=".Utils.LoginActivity">
+
+    <!-- 🔹 Top curved gradient -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="260dp"
+        android:background="@drawable/half_cut_bg">
+
+        <ImageView
+            android:layout_width="110dp"
+            android:layout_height="110dp"
+            android:layout_gravity="center"
+            android:src="@drawable/logo"
+            android:contentDescription="@string/app_name"
+            android:scaleType="centerInside"/>
+    </FrameLayout>
+
+    <!-- 🔹 Scrollable main content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:overScrollMode="never"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- 🔹 Outer Card -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="12dp"
+                android:layout_marginStart="25dp"
+                android:layout_marginEnd="25dp"
+                android:layout_marginTop="-50dp"
+                app:cardCornerRadius="28dp"
+                app:cardElevation="2dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="28dp"
+                    android:gravity="center_horizontal"
+                    android:background="@drawable/premium_card_bg">
+
+                    <!-- 🔹 SignIn / SignUp Switch -->
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="250dp"
+                        android:layout_height="48dp"
+                        android:layout_marginBottom="28dp"
+                        app:cardBackgroundColor="@color/white"
+                        app:cardCornerRadius="40dp"
+                        app:cardElevation="10dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <!-- SignIn Half (Active) -->
+                            <LinearLayout
+                                android:id="@+id/tvSignIn"
+                                android:layout_width="0dp"
+                                android:layout_height="48dp"
+                                android:layout_weight="1"
+                                android:background="@drawable/right_rounded_gold"
+                                android:gravity="center">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/SignIn_txt"
+                                    android:fontFamily="sans-serif-medium"
+                                    android:textColor="#1E3A8A"
+                                    android:textSize="16sp"
+                                    android:textStyle="bold"
+                                    android:ellipsize="none"
+                                    android:singleLine="true"/>
+                            </LinearLayout>
+
+                            <!-- SignUp Half (Inactive) -->
+                            <LinearLayout
+                                android:id="@+id/tvSignUp"
+                                android:layout_width="0dp"
+                                android:layout_height="48dp"
+                                android:layout_weight="1"
+                                android:gravity="center">
+
+                                <TextView
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/SignUp_txt"
+                                    android:fontFamily="sans-serif-medium"
+                                    android:textColor="@color/navy_blue"
+                                    android:textSize="16sp"
+                                    android:textStyle="bold"
+                                    android:ellipsize="none"
+                                    android:singleLine="true"/>
+                            </LinearLayout>
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+
+                    <!-- 🔹 Email Input -->
+                    <EditText
+                        android:id="@+id/etEmail"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:hint="@string/Email_txt"
+                        android:textColor="@color/txt_color"
+                        android:textColorHint="@color/hint_color"
+                        android:inputType="textEmailAddress"
+                        android:padding="12dp"
+                        android:background="@drawable/premium_card_bg"
+                        android:layout_marginBottom="16dp" />
+
+                    <!-- 🔹 Password Input + Eye Icon -->
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="16dp">
+
+                        <EditText
+                            android:id="@+id/etPassword"
+                            android:layout_width="match_parent"
+                            android:layout_height="50dp"
+                            android:hint="@string/Password_txt"
+                            android:textColor="@color/txt_color"
+                            android:textColorHint="@color/hint_color"
+                            android:inputType="textPassword"
+                            android:padding="12dp"
+                            android:background="@drawable/premium_card_bg"
+                            android:gravity="center_vertical"/>
+
+                        <ImageView
+                            android:id="@+id/ivTogglePassword"
+                            android:layout_width="15dp"
+                            android:layout_height="13dp"
+                            android:layout_alignParentEnd="true"
+                            android:layout_centerVertical="true"
+                            android:layout_marginEnd="10dp"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:padding="2dp"
+                            android:src="@drawable/ic_visibility_off"
+                            tools:ignore="TouchTargetSizeCheck,SpeakableTextPresentCheck" />
+                    </RelativeLayout>
+
+                    <!-- 🔹 Forgot Password -->
+                    <TextView
+                        android:id="@+id/tvForgotPassword"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="end"
+                        android:fontFamily="sans-serif"
+                        android:text="@string/Forgot_Password_txt"
+                        android:textColor="#3949AB"
+                        android:textStyle="bold"
+                        android:textSize="14sp"
+                        android:layout_marginBottom="20dp"/>
+
+                    <!-- 🔹 Login Button -->
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnLogin"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:text="@string/Login_txt"
+                        android:fontFamily="sans-serif-medium"
+                        android:textStyle="bold"
+                        android:textSize="16sp"
+                        android:textColor="@android:color/white"
+                        android:layout_marginBottom="16dp"
+                        android:background="@drawable/gold_gradient"
+                        app:backgroundTint="@null"
+                        app:cornerRadius="40dp"
+                        android:elevation="6dp"/>
+
+                    <!-- 🔹 Progress Bar -->
+                    <ProgressBar
+                        android:id="@+id/progressBar"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:visibility="gone"
+                        style="?android:attr/progressBarStyleLarge"
+                        android:indeterminate="true"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

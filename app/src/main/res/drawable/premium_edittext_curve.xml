@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Gradient Fill -->
+    <gradient
+        android:angle="270"
+        android:startColor="#FFFFFF"
+        android:endColor="#F5F7FA" />
+
+    <!-- Smooth Corners -->
+    <corners android:radius="28dp" />
+
+    <!-- Luxury Thin Border -->
+    <stroke
+        android:width="2.5dp"
+        android:color="#00B8D4"/>
+</shape>

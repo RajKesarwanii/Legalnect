@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/white"
+    tools:context=".Utils.RejectedScreenActivity">
+
+  <!-- Lottie Animation -->
+  <com.airbnb.lottie.LottieAnimationView
+      android:id="@+id/lottieRejected"
+      android:layout_width="180dp"
+      android:layout_height="180dp"
+      app:lottie_rawRes="@raw/rejected"
+      app:lottie_autoPlay="true"
+      app:lottie_loop="true" />
+
+  <!-- CardView for clean UI -->
+  <androidx.cardview.widget.CardView
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="10dp"
+      android:padding="24dp"
+      app:cardCornerRadius="20dp"
+      app:cardElevation="10dp"
+      app:cardBackgroundColor="@android:color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center">
+
+      <!-- Rejected Title -->
+      <TextView
+          android:id="@+id/tvRejectedTitle"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:text="Request Rejected !!"
+          android:textColor="#D32F2F"
+          android:textSize="24sp"
+          android:textStyle="bold"
+          android:gravity="center"
+          android:layout_marginTop="16dp" />
+
+      <!-- Reason Message -->
+      <TextView
+          android:id="@+id/tvRejectedMessage"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:text="Unfortunately, your request was not approved."
+          android:textStyle="bold"
+          android:textColor="#444444"
+          android:textSize="16sp"
+          android:gravity="center"
+          android:layout_marginTop="12dp"
+          android:lineSpacingExtra="4dp"
+          android:padding="8dp" />
+
+      <!-- Try Again Button -->
+      <Button
+          android:id="@+id/btnTryAgain"
+          android:layout_width="match_parent"
+          android:layout_height="48dp"
+          android:layout_marginTop="20dp"
+          android:text="Submit for Review"
+          android:textAllCaps="false"
+          android:textStyle="bold"
+          android:layout_margin="10dp"
+          android:textColor="@android:color/white"
+          android:backgroundTint="#D32F2F"
+          android:elevation="6dp" />
+    </LinearLayout>
+  </androidx.cardview.widget.CardView>
+
+</LinearLayout>
